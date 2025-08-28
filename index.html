@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Mudassar – Front‑End Developer Portfolio (HTML + CSS only, fully responsive, no JavaScript)." />
+  <title>Mudassar | Front‑End Developer Portfolio</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container nav" aria-label="Primary">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">M</div>
+        <span>Mudassar</span>
+      </div>
+
+      <!-- CSS-only hamburger menu -->
+
+      <input type="checkbox" id="nav-toggle" aria-label="Toggle navigation" />
+      <label for="nav-toggle" class="burger" aria-hidden="true"><span></span></label>
+
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!--  Hero -->
+
+
+  <main id="home" class="container hero">
+    <section class="hero-card">
+      <span class="kicker">Hello </span>
+      <h1>I’m <span style="background:linear-gradient(90deg,var(--brand),var(--brand-2)); -webkit-background-clip:text; background-clip:text; color:transparent;">Mudassar</span> — Front‑End Developer</h1>
+      <p class="subtitle">I’m a Front‑End Developer intern seeking an opportunity to gain experience, improve my skills, and contribute to real projects.</p>
+  
+      <div  class="badges" aria-label="Highlights">
+        <div class="badge">Semantic HTML</div>
+        <div class="badge">Modern CSS</div>
+        <div class="badge">Responsive Design</div>
+        <div class="badge">Java Script</div>
+        <div class="badge">Node.Js</div>
+        <div class="badge">Word Press</div>
+      </div>
+    </section>
+
+    <figure class="avatar">
+      <div class="frame"><img src="/IMG-20250621-WA0044-removebg-preview (1).png" alt=""></div>
+    </figure>
+  </main>
+
+  <!--About -->
+
+  <section id="about" class="container">
+    <div class="section-title">
+      <h2>About Me</h2>
+      <div class="line"></div>
+    </div>
+
+    <div class="about">
+      <article class="card">
+        <h3>Who I Am</h3>
+        <p>I’m a front-end developer focused on building clean UIs and smooth user experiences. I enjoy turning ideas into fast, accessible web pages that look great on every device, and I’m currently looking for a front-end developer internship to learn and grow further.</p>
+        <p class="muted">Based in Pakistan • English & Urdu • Open to remote opportunities</p>
+        <div class="cta"><a href="#contact" class="btn">Hire Me</a><a class="btn ghost" href="#" download>Download CV</a></div>
+      </article>
+      <div class="grid-2">
+        <article class="card">
+          <h3>Quick Facts</h3>
+          <ul>
+            <li>HTML5 + modern CSS (Flexbox, Grid)</li>
+            <li>looking for a Front-end Developer internship</li>
+            <li>responsive and user-friendly design</li>
+            <li>Basic Git & GitHub workflow</li>
+            <li>HTML, CSS, JavaScript</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Tooling</h3>
+          <ul>
+            <li>VS Code</li>
+            <li>Git & GitHub</li>
+            <li>NPM</li>
+            <li>Netlify / GitHub Pages deploys</li>
+            <li>Figma/Canva</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!--  Skills  -->
+
+  <section id="skills" class="container">
+    <div class="section-title"><h2>Skills</h2><div class="line"></div></div>
+    <div class="skills-grid" role="list">
+      <article class="skill" role="listitem">
+        <header style="display:flex;justify-content:space-between;align-items:center;">
+          <strong>HTML5</strong><span class="muted">Advanced</span>
+        </header>
+        <div class="meter" aria-label="HTML proficiency"><span style="width:90%"></span></div>
+      </article>
+      
+      <article class="skill" role="listitem">
+        <header style="display:flex;justify-content:space-between;align-items:center;">
+          <strong>CSS3 </strong><span class="muted">Advanced</span>
+        </header>
+        <div class="meter" aria-label="CSS proficiency"><span style="width:88%"></span></div>
+      </article>
+      <article class="skill" role="listitem">
+        <header style="display:flex;justify-content:space-between;align-items:center;">
+          <strong>Responsive Design</strong><span class="muted">Advanced</span>
+        </header>
+        <div class="meter" aria-label="Responsive proficiency"><span style="width:92%"></span></div>
+      </article>
+      <article class="skill" role="listitem">
+        <header style="display:flex;justify-content:space-between;align-items:center;">
+          <strong>Word Press</strong><span class="muted">Intermediate</span>
+        </header>
+        <div class="meter" aria-label="A11y proficiency"><span style="width:70%"></span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Projects -->
+
+<section id="projects" class="container">
+  <div class="section-title"><h2>Projects</h2><div class="line"></div></div>
+  <div class="projects-grid">
+
+    <article class="project">
+      <div class="thumb">
+        <img src="/Food.png" alt="Responsive Food Website preview">
+      </div>
+      <div class="content">
+        <h3>Responsive Food Website</h3>
+        <p class="muted">I created a responsive food website that works smoothly on all devices, with a clean design and easy navigation.</p>
+        <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span></div>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="thumb">
+        <img src="/Fastion.png" alt="Portfolio preview">
+      </div>
+      <div class="content">
+        <h3>Fastion Website</h3>
+        <p class="muted">I created a responsive fashion website using HTML & CSS. It includes sections like New Arrivals, Shop by Collection, About Me, and Contact, with a clean and modern layout.</p>
+        <div class="tags"><span class="tag">Responsive</span><span class="tag">CSS</span><span class="tag">HTML</span></div>
+      </div>
+  
+    </article>
+
+    <article class="project">
+      <div class="thumb">
+        <img src="/Idhaq.png" alt="Landing page preview">
+      </div>
+      <div class="content">
+        <h3>Idhaq Deck</h3>
+        <p class="muted">“I built a responsive wood decking website using HTML & CSS, featuring projects, client reviews, and a clean modern design.”</p>
+        <div class="tags"><span class="tag">Responsive</span><span class="tag">HTML</span><span class="tag">CSS</span></div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+
+
+
+  <!-- = Experience = -->
+
+  <section id="experience" class="container">
+    <div class="section-title"><h2>Experience</h2><div class="line"></div></div>
+    <div class="timeline">
+      <article class="tl-item">
+        <header style="display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;">
+          <strong>Front‑End Intern – YoungDev Interns</strong>
+          <span class="muted">jan 2025 · Remote</span>
+        </header>
+        <ul>
+          <li>Built responsive web pages with HTML, CSS, JS</li>
+          <li>Improved UI/UX through team collaboration</li>
+          <li>Optimized performance for clean, user-friendly interfaces</li>
+        </ul>
+      </article>
+      <article class="tl-item">
+        <header style="display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;">
+          <strong>WEb Developer intern - Dao Tek</strong>
+          <span class="muted">July–2025 .Remote (Present)</span>
+        </header>
+        <p class="muted">As a Web Developer at GAOtek, I was responsible for building and maintaining 
+responsive websites, ensuring cross-browser compatibility, optimizing 
+performance, and collaborating with the team to deliver clean, user-friendly, 
+and efficient web solutions</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Services  -->
+
+
+
+ <section id="services" class="container">
+  <div class="section-title">
+    <h2>Services</h2>
+    <div class="line"></div>
+  </div>
+  <div class="grid-3">
+
+    <article class="project" style="min-height:100%">
+      <div class="thumb" aria-label="Static website">
+        <img   src="/Reparo - Computer And Mobile Repair HTML5 Template.jpg" alt="Static Website">
+      </div>
+      <div class="content">
+        <h3>Static Websites</h3>
+        <p class="muted">Static websites are simple sites built with HTML, CSS, and sometimes JavaScript. They display fixed content, load fast, and are ideal for portfolios, business info, and landing pages.</p>
+      </div>
+    </article>
+
+    <article class="project" style="min-height:100%">
+      <div class="thumb" aria-label="Landing pages">
+        <img src="/download (1).jpg" alt="Landing Pages">
+      </div>
+      <div class="content">
+        <h3>Landing Pages</h3>
+        <p class="muted">Landing pages are single web pages created with HTML, CSS, and sometimes JavaScript. They focus on one goal, load fast, and are ideal for promotions, sign-ups, and sales.</p>
+      </div>
+    </article>
+
+    <article class="project" style="min-height:100%">
+      <div class="thumb" aria-label="UI components">
+        <img src="/Ui.jpg" alt="UI Components">
+      </div>
+      <div class="content">
+        <h3>UI Components</h3>
+        <p class="muted">UI components are reusable elements built with HTML, CSS, and sometimes JavaScript. They include buttons, forms, cards, and menus, making websites easier to build and use.</p>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+
+  <!-- Testimonial-->
+
+  <section id="testimonials" class="container">
+    <div class="section-title"><h2>Testimonials</h2><div class="line"></div></div>
+    <div class="snap-row" aria-label="Testimonials carousel (scroll horizontally)">
+      <article>
+        <p>“Mudassar delivered a polished landing page ahead of schedule. Loved the attention to detail.”</p>
+        <p class="muted">— Mubashir Hussain</p>
+      </article>
+      <article>
+        <p>“Great communication and very clean CSS. The site loads fast on mobile.”</p>
+        <p class="muted">— Waqar Ali</p>
+      </article>
+      <article>
+        <p>“Understood the brief perfectly. Will hire again for future updates.”</p>
+        <p class="muted">— Faizan</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Contact  -->
+
+  <section id="contact" class="container">
+    <div class="section-title"><h2>Contact</h2><div class="line"></div></div>
+    <div class="about">
+      <article class="card">
+        <h3>Let’s work together</h3>
+        <p>Have a project or internship opportunity? Send me a message. I’ll reply quickly.</p>
+        <ul class="muted">
+          <li>Email: <a href="mudassar@gmail.com">mudassar3616@gmail.com</a></li>
+          <li>GitHub: <a href="https://github.com/mudassar3616" target="_blank" rel="noreferrer">mudassar3616 </a></li>
+          <li>LinkedIn: <a href="https://www.linkedin.com/in/mudassarwebdeveloper/" target="_blank" rel="noreferrer">Mudassar (Front End Developer Intern) Hussain</a></li>
+        </ul>
+      </article>
+      <form class="card" action="mailto:hello@mudassar.dev" method="post" enctype="text/plain">
+        <label>
+          Name
+          <input name="name" placeholder="Your name" required />
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" placeholder="your name@.com" required />
+        </label>
+        <label>
+          Project Type
+          <select name="type">
+            <option>Static Website</option>
+            <option>Landing Page</option>
+            <option>UI Components</option>
+            <option>Other</option>
+          </select>
+        </label>
+        <label>
+          Message
+          <textarea name="message" placeholder="Tell me about your project…" required></textarea>
+        </label>
+        <button class="btn" type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+</body>
+</html>
